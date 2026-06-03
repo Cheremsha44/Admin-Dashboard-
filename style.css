@@ -28,7 +28,7 @@ body{
     "sidebar content"
     "bottom-footer bottom-footer";
     grid-template-columns: 300px 1fr;
-    grid-template-rows: 100px 1fr 50px;
+    grid-template-rows: auto 1fr auto;
 }
 
 .sidebar{
@@ -38,6 +38,8 @@ body{
     display: flex;
     flex-direction: column;
     gap: 50px;
+    box-shadow: 4px 0 15px rgba(0, 0, 0, 0.1);
+    z-index: 10;
 }
 
 .sidebar__logo{
@@ -105,11 +107,92 @@ body{
 .top-bar{
     grid-area: top-bar; 
     background-color: rgb(255, 255, 255); 
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    z-index: 10;
+}
+
+.top-bar__top{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0.5rem 1.5rem;
+}
+
+
+.top-bar__search{
+    display: flex;
+    align-items: center;
+    gap: 1rem; 
+    flex-grow: 2;
+}
+
+.top-bar__search>svg{
+    fill: rgb(0, 0, 0);
+    width: 30px; 
+    height: 30px;
+}
+
+.search-input{
+    width: 60%;
+    border-radius: 15px;
+    background-color: rgb(226, 238, 248);
+    border: none;
+    padding: 5px 15px;
+}
+
+
+.top-bar__profile{
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.top-bar__profile>svg{
+    fill: rgb(0, 0, 0);
+    width: 30px; 
+    height: 30px;
+}
+
+.profile-img{
+    width: 75px;
+    border-radius: 100px;
+}
+
+.top-bar__hi{
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.hi-img{
+    width: 115px;
+    border-radius: 100px;
+}
+
+.top-bar__bottom{
+    display: flex;
+    justify-content: space-between;
+    padding: 0.5rem 1.5rem;
+}
+
+.top-bar__menu{
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+.menu-button{
+    background-color: rgb(49, 125, 187);
+    color: rgb(255, 255, 255);
+    padding: 0.3rem 1rem;
+    border: none;
+    border-radius: 15px;
+    font-weight: 600;
 }
 
 .content{
     grid-area: content; 
     background-color: rgb(203, 212, 212);
+    display: flex;
 }
 
 .bottom-footer{
